@@ -1,0 +1,5 @@
+id,name,host_id,city,price,minimum_nights,availability_365
+101,Sunny Apartment,447,New York,120,2,180
+102,Cozy Studio,890,Los Angeles,90,1,200
+103,Beach House,321,Miami,200,3,150
+104,Modern Loft,888,Chicago,110,2,220

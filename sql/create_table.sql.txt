@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS airbnb_listings (
+    id INT PRIMARY KEY,
+    name TEXT,
+    host_id INT,
+    city TEXT,
+    price FLOAT,
+    minimum_nights INT,
+    availability_365 INT
+);
